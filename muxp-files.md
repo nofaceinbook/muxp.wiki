@@ -17,16 +17,16 @@ Everything after '#' is interpreted as a comment.
 
 
 * "cut_polygon" : ["coordinates"],    --> cuts polygon defined by coordinates in mesh, usually has also value elevation to assigned to all vertices inside polygon
-* "cut_ramp" : ["coordinates", "3d_coordinates"],   --> cuts polygon in mesh, wehre elevation of vertices is taken from plane assigned by three * 3d_coordinates (currently has error)
-*     "cut_flat_terrain_in_mesh" : ["coordinates", "terrain", "elevation"],   --> cuts a flat polygon with elevation and given terrain (currently only simple terrain fromat without s/t coordinates)
-*     "cut_spline_segment" : ["3d_coordinates", "terrain", "width", "profile_interval"],  --> used to create a runway profile defined by spline through 3d_coordinates
-*     "update_network_levels" : ["coordinates", "road_coords_drapped"], --> you could change elevation levels for roads (but very difficult to apply and explain)
-*     "limit_edges" : ["coordinates", "edge_limit"],  --> all triangle edges of mesh inside polygon will not be longer than limitg after this command was executed
-*     "update_raster_elevation" : ["coordinates", "elevation"],  --> In case elevation of mesh is defined by raster (like default XP), than you could set all raster squares in polygon to that elev.
-*     "update_raster4spline_segment" : ["3d_coordinates", "width"],  --> simiilar, like cut_spline but applying elevation changes to the raster instead to vertices directly
-*     "update_elevation_in_poly": ["coordinates", "elevation"],  --> sets alle vertices inside polygon to given elevation
-*     "extract_mesh_to_file": ["coordinates"],  --> extracts mesh inside polygon to a .obj file to be eg. imported in blender (only physical mesh, no overlays! and no texture exported)
-*     "insert_mesh_from_file": ["coordinates", "terrain"], --> imports mesh from .obj file (only elevation mesh that will be set to the defined simple terrain (no s/t coordinates))
-*     "exit_without_update": []  --> exit muxp without changing dsf, especially used when just exporting parts to .obj file and not applying changes
+* "cut_ramp" : ["coordinates", "3d_coordinates"],   --> cuts polygon in mesh, wehre elevation of vertices is taken from plane assigned by three * 3d_coordinates 
+* "cut_flat_terrain_in_mesh" : ["coordinates", "terrain", "elevation"],   --> cuts a flat polygon with elevation and given terrain (currently only simple terrain fromat without s/t coordinates)
+* "cut_spline_segment" : ["3d_coordinates", "terrain", "width", "profile_interval"],  --> used to create a runway profile defined by spline through 3d_coordinates
+* "update_network_levels" : ["coordinates", "road_coords_drapped"], --> you could change elevation levels for roads (but very difficult to apply and explain)
+* "limit_edges" : ["coordinates", "edge_limit"],  --> all triangle edges of mesh inside polygon will not be longer than limitg after this command was executed
+* "update_raster_elevation" : ["coordinates", "elevation"],  --> In case elevation of mesh is defined by raster (like default XP), than you could set all raster squares in polygon to that elev.
+* "update_raster4spline_segment" : ["3d_coordinates", "width"],  --> simiilar, like cut_spline but applying elevation changes to the raster instead to vertices directly
+* "update_elevation_in_poly": ["coordinates", "elevation"],  --> sets alle vertices inside polygon to given elevation
+* "extract_mesh_to_file": ["coordinates"],  --> extracts mesh inside polygon to a .obj file to be eg. imported in blender (only physical mesh, no overlays! and no texture exported)
+* "insert_mesh_from_file": ["coordinates", "terrain"], --> imports mesh from .obj file (only elevation mesh that will be set to the defined simple terrain (no s/t coordinates))
+* "exit_without_update": []  --> exit muxp without changing dsf, especially used when just exporting parts to .obj file and not applying changes
 
     
