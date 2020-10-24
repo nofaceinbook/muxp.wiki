@@ -29,5 +29,6 @@ Everything after '#' is interpreted as a comment.
 * "extract_mesh_to_file": ["coordinates"],  --> extracts mesh inside polygon to a .obj file to be eg. imported in blender (only physical mesh, no overlays! and no texture exported)
 * "insert_mesh_from_file": ["coordinates", "terrain"], --> imports mesh from .obj file (only elevation mesh that will be set to the defined simple terrain (no s/t coordinates))
 * "exit_without_update": []  --> exit muxp without changing dsf, especially used when just exporting parts to .obj file and not applying changes
+* "unflatten_default_apt": [name] --> in case default aiport in global airports.dat with ICAO code defined by name has flatten flag set, this is removed
 
     
