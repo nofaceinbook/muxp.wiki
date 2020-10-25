@@ -9,6 +9,7 @@ The definitions are organized as yaml configurations.
 * **area:** This specifies the corner coordinates of the area that will be adapted as 4 float values (lower latitude, higher latitude, lower longitude, higher longitude). This area is extraced, adpated by muxp and inserted again in the dsf file. So make sure that all your changes are within this area.
 
 ### Optional keys:
+* **source_dsf:** This allows to define for which scenery pack this MUXP file should be used for. It could include several packs separated by whitespace. The preferred can be specified by ‘DEFAULT’ (for default X-Plane mesh) or by pack=scenery_pack_name. In case the name should not match completely ‘*’ can be used and all after this asterisk must be included in the pack name at any position (e.g. use _pack=*Ortho4XP_ in case your MUXP file is working for Ortho4XP dsf files.
 * **description:** This string allows you to give some more details an the changes.
 * **author:** Allows you to add you as an author for that fiel (type string).
 
@@ -29,6 +30,6 @@ Everything after '#' is interpreted as a comment.
 * "extract_mesh_to_file": ["coordinates"],  --> extracts mesh inside polygon to a .obj file to be eg. imported in blender (only physical mesh, no overlays! and no texture exported)
 * "insert_mesh_from_file": ["coordinates", "terrain"], --> imports mesh from .obj file (only elevation mesh that will be set to the defined simple terrain (no s/t coordinates))
 * "exit_without_update": []  --> exit muxp without changing dsf, especially used when just exporting parts to .obj file and not applying changes
-* "unflatten_default_apt": [name] --> in case default aiport in global airports.dat with ICAO code defined by name has flatten flag set, this is removed
+* "unflatten_default_apt": [name] --> in case default airport in global airports.dat with ICAO code defined by name has flatten flag set, this is removed
 
     
