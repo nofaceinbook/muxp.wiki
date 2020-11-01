@@ -12,6 +12,7 @@ The definitions are organized as yaml configurations.
 * **source_dsf:** This allows to define for which scenery pack this MUXP file should be used for. It could include several packs separated by whitespace. The preferred can be specified by ‘DEFAULT’ (for default X-Plane mesh) or by pack=scenery_pack_name. In case the name should not match completely ‘*’ can be used and all after this asterisk must be included in the pack name at any position (e.g. use _pack=*Ortho4XP_ in case your MUXP file is working for Ortho4XP dsf files.
 * **description:** This string allows you to give some more details an the changes.
 * **author:** Allows you to add you as an author for that fiel (type string).
+* **elevation_step:** Allows you to set the “resolution” of elevation that will be used for dsf file in float format. Default is 0.05 (in meter) if nothing is defined, which is usually enough, except you have an extremely curved runway like in Courchevel where 0.01 is appropriate. In case you don’t need any submeter elevation for your mesh you could also set it to 1 which is default X-Plane value. The lower the step the more accuracy for you mesh but the more memory needed for your dsf file.
 
 Everything after '#' is interpreted as a comment.
 
